@@ -15,6 +15,5 @@ btns.forEach((btnItem , index) => {
             listItem.classList.add('hidden')
         })
         }
-
     })
 })
