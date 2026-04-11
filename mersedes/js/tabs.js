@@ -1,3 +1,4 @@
+const tabs = () => {
 const tabsHadlerElems = document.querySelectorAll('[data-tabs-handler]');
 const tabsContentElems = document.querySelectorAll('[data-tabs-field]');
 
@@ -18,4 +19,6 @@ for (let btn of tabsHadlerElems) {
             }
         });
     });
-}
+}}
+
+tabs()

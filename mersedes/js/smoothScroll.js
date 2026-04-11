@@ -1,4 +1,4 @@
-const scroll = () =>{
+
 const linksHeader = document.querySelectorAll('.menu-list__link')
 const mainScroll = document.querySelectorAll('.main__scroll')
 const newAray = [...linksHeader , ...mainScroll]
@@ -15,9 +15,7 @@ newAray.forEach(link => {
         })
     })
 })
-}
 
-scroll()
 
 
 ///.substr(1)- otrezat perwyj element 
